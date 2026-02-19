@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+node_modules
+dist
+.venv
+venv
+.env
+mastrobistro.db
+.git
+.gitignore
+frontend/react-app/.env
+frontend/react-app/node_modules
